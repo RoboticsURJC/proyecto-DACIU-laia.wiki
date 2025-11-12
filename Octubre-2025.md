@@ -9,3 +9,5 @@ Author links open overlay panel
 Se han estudiado diferentes posibilidades para conseguir/construir la base de datos que se necesita. Primero se ha valorado hacer imágenes propias, aunque esto ha resultado complicado por el momento. Se han encontrado diferentes bases de datos online a valorar como las de a continuación. 
 * [AI4Mars: A Dataset for Terrain-Aware Autonomous Driving on Mars](https://zenodo.org/records/15995036)
 * 
+
+### Otros
