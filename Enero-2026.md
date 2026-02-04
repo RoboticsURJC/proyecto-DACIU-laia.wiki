@@ -1,4 +1,4 @@
-### Lecturas
+## Lecturas
 [Deep Learning Based Mars Terrain Classification with Edge Detection for Planetary Rovers](https://ieeexplore.ieee.org/abstract/document/11170510)
 * Dataset: NASA’s Mars Science Laboratory (MSL) Curiosity rover y proyecto AI4Mars.
 * Utiliza timestamps en días marcianos.
@@ -64,7 +64,7 @@
 * Muestra que en el cráter Jezero no habría habido lagos, ya que en comparación es mucho menos profundo.
 
 
-### Pruebas dataset
+## Pruebas dataset
 He hecho diversas pruebas con el dataset para decidir como se dividirían las imágenes, que algoritmos y métodos van a ser más eficientes con la base de datos seleccionada, y un análisis general.
 
 Me he encontrado con dos problemas principales a la hora de hacer los primeros algoritmos:
@@ -96,4 +96,4 @@ Además se ha hecho un primer algoritmo identificativo de comparación de algori
    7. Naive Bayes         : 0.3148 (31.48%)
 
 
-Sin embargo, se hace un uso de muy pocas imágenes por lo que estos resultados hay que ampliarlos.
+Sin embargo, se hace un uso de muy pocas imágenes por lo que estos resultados hay que ampliarlos, además de hacer una comparación de variación con diversos run.
